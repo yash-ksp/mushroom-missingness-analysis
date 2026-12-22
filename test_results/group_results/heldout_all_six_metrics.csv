@@ -1,0 +1,7 @@
+"model","imputation","accuracy","roc_auc","sensitivity","specificity","TN","FP","FN","TP"
+"Decision Tree","mode",1,1,1,1,842,0,0,783
+"Random Forest","mode",1,1,1,1,842,0,0,783
+"LASSO","mode",0.995692307692308,0.999848320759124,0.991060025542784,1,842,0,7,776
+"Decision Tree","knn",1,1,1,1,842,0,0,783
+"Random Forest","knn",1,1,1,1,842,0,0,783
+"LASSO","knn",0.995692307692308,0.999872589437664,0.991060025542784,1,842,0,7,776

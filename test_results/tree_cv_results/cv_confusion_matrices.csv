@@ -1,0 +1,17 @@
+"model","imputation","Actual","Predicted","Freq"
+"Decision Tree","knn","e","e",3366
+"Decision Tree","knn","p","e",4
+"Decision Tree","knn","e","p",0
+"Decision Tree","knn","p","p",3129
+"Random Forest","knn","e","e",3366
+"Random Forest","knn","p","e",2
+"Random Forest","knn","e","p",0
+"Random Forest","knn","p","p",3131
+"Decision Tree","mode","e","e",3366
+"Decision Tree","mode","p","e",4
+"Decision Tree","mode","e","p",0
+"Decision Tree","mode","p","p",3129
+"Random Forest","mode","e","e",3366
+"Random Forest","mode","p","e",2
+"Random Forest","mode","e","p",0
+"Random Forest","mode","p","p",3131

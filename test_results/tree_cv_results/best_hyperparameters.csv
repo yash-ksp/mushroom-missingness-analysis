@@ -1,0 +1,5 @@
+"model","imputation","settings","num_trees"
+"Decision Tree","mode","cp=0; maxdepth=10; minsplit=5",NA
+"Random Forest","mode","mtry=3; min.node.size=10",300
+"Decision Tree","knn","cp=0; maxdepth=10; minsplit=5",NA
+"Random Forest","knn","mtry=3; min.node.size=10",300

@@ -1,0 +1,25 @@
+R version 4.3.1 (2023-06-16)
+Platform: aarch64-apple-darwin20 (64-bit)
+Running under: macOS Sonoma 14.4
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.3-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.3-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.11.0
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] glmnet_4.1-9     Matrix_1.5-4.1   rpart.plot_3.1.2 pROC_1.18.5     
+[5] ranger_0.17.0    rpart_4.1.24    
+
+loaded via a namespace (and not attached):
+ [1] codetools_0.2-19 shape_1.4.6.1    lattice_0.21-8   splines_4.3.1   
+ [5] iterators_1.0.14 foreach_1.5.2    grid_4.3.1       compiler_4.3.1  
+ [9] plyr_1.8.9       tools_4.3.1      Rcpp_1.1.2       survival_3.5-5  
